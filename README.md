@@ -2,7 +2,7 @@
 
 Judgments of Sierra Leone's courts as published by [SierraLII](https://sierralii.gov.sl) (the Sierra Leone Legal Information Institute): one file and one commit per decision, dated noon (Freetown, GMT) on the judgment date, with the court as the commit's author. Companion to [lexifina/sierra-leone-law](https://github.com/lexifina/sierra-leone-law) (legislation). Private.
 
-**What is in it now:** the decisions SierraLII publishes as text (HTML, or a born-digital PDF's text layer). Most SierraLII judgments (Court of Appeal, Supreme Court and High Court) are scans; they are held, because no OCR is done. See [`REPRODUCE.md`](REPRODUCE.md).
+**What is in it now:** 358 decisions: those SierraLII publishes as text (HTML, or a born-digital PDF's text layer), and 274 scans whose PDF already carries a clean text layer (publisher OCR). About 1,200 more SierraLII judgments are scans with no text layer; they are held, because Lexifina does no OCR. See [`REPRODUCE.md`](REPRODUCE.md).
 
 Layout: `<court>/<year>/<number>.md`, the court being SierraLII's code (`slsc` Supreme Court, `slca` Court of Appeal, `slhc*` High Court and its divisions, `scsl` Special Court for Sierra Leone). Each file starts with the case name, citation, court, case number, judges, judgment date and the SierraLII address, then the text.
 

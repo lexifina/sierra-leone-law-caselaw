@@ -11,6 +11,6 @@ Tools: lexifina/sierra-leone-law `tools/sierralii/` (`fetch.py`, `build_judg.py`
    runner appends every 20 minutes while the fetch runs, so a later batch can hold older decisions).
 
 Text: the HTML judgment text, or a PDF's text layer if the PDF is born-digital (a page image on at most half its pages).
-A scan is held even if it carries someone's OCR layer. Commit: author the court (`<code>@sierralii.invalid`), date noon
+A scan (a page image on most pages) is taken only where the PDF SierraLII serves already carries a text layer that reads cleanly (90% of its words well formed); its commit carries `Text-source: publisher OCR`. Lexifina does no OCR. Commit: author the court (`<code>@sierralii.invalid`), date noon
 GMT on the judgment date, trailers `Decided`, `In-force` (the judgment date), `In-force-basis`, `Court`, `Citation`,
-`Source`, `Text-from`, `Source-sha256`. Held decisions and reasons: `judg_result.json` next to the tools.
+`Source`, `Text-from`, `Text-source` (scans only), `Source-sha256`. A decision given before 1970 is stamped 1970-01-01 (git cannot store earlier dates); its real day is in the subject and the `Decided`/`In-force` trailers. Held decisions and reasons: `judg_result.json` next to the tools.
