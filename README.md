@@ -1,6 +1,6 @@
 # Sierra Leone: case law in git
 
-Judgments of Sierra Leone's courts as published by [SierraLII](https://sierralii.gov.sl) (the Sierra Leone Legal Information Institute): one file and one commit per decision, dated noon (Freetown, GMT) on the judgment date, with the court as the commit's author. Companion to [lexifina/sierra-leone-law](https://github.com/lexifina/sierra-leone-law) (legislation). Private.
+Judgments of Sierra Leone's courts as published by [SierraLII](https://sierralii.gov.sl) (the Sierra Leone Legal Information Institute): one file and one commit per decision, dated noon (Freetown, GMT) on the judgment date, with the court as the commit's author. Companion to [lexifina/sierra-leone-law](https://github.com/lexifina/sierra-leone-law) (legislation).
 
 **What is in it now:** 358 decisions: those SierraLII publishes as text (HTML, or a born-digital PDF's text layer), and 274 scans whose PDF already carries a clean text layer (publisher OCR). About 1,200 more SierraLII judgments are scans with no text layer; they are held, because Lexifina does no OCR. See [`REPRODUCE.md`](REPRODUCE.md).
 
